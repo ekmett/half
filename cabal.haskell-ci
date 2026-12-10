@@ -1,3 +1,4 @@
+distribution:           jammy
 branches:               master
 no-tests-no-benchmarks: False
 unconstrained:          False
