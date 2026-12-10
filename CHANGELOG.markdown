@@ -1,5 +1,5 @@
-next [????.??.??]
------------------
+0.3.4 [2026.12.10]
+------------------
 * Fix a bug in the implementation of `decodeFloat` that would cause it to return
   incorrect values on subnormal inputs.
 * Fix a bug that would cause `s << 31` to trigger undefined behavior if `s` is
